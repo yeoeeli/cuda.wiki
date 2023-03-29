@@ -33,6 +33,8 @@ Software
         - run in cmd: `jupyter lab` OR `jupyter notebook`
         - run in jupyter: import cuda - if no errors, means it is likely that installation is successful :)
 
+Useful commands
+  - nvidia-smi - to check how is it going with the GPU card
 
 
 

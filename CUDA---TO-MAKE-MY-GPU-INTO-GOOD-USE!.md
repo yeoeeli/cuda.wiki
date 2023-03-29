@@ -14,6 +14,7 @@ Hardware (existing computer was kinda noisy while the script was running)
 Software
   - Windows 11 
   - Cuda toolkit
+    - **PLEASE INSTALL THE 11.8 VERSION**, because [RAPIDS](https://docs.rapids.ai/install) only supports up to 11.8 
   - Ubuntu via WSL2 - this requires around 40gb of SSD space
     - pls refer below to see how to install! 
 

@@ -10,6 +10,7 @@ Hardware (existing computer was kinda noisy while the script was running)
   - a decent GPU VRAM - tried with a GTX1060 6GB and almost vomit blood becoz the GPU temp was ranging at 81-84 degree, but VRAM seems to be good level tho it throws an badstallocation error (ie memory error) lol .
   - a decent RAM - tried with a 16gb 1600mhz. lol lol lol. 
   - a ample amount of SSD storage space - tried it with a 256gb (with only 50gb available for use), lol lol lol. 
+  - a decent CPU - current on i5 Xeon
 
 Software
   - Windows 11 

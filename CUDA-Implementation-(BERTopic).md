@@ -1,3 +1,8 @@
+0_Preparation
+  - pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu116
+  - pip install bertopic
+  - pip install cuml-cu11 --extra-index-url=https://pypi.nvidia.com
+
 Data spec - refer [here](https://github.com/yeoeeli/nlp_topic_modelling/wiki/2.4_Implementation-(BERTopic)). 
 
 Reference

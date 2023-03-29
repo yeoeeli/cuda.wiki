@@ -27,7 +27,11 @@ Software
         - start conda: open a new terminal window, which should now show Conda initialized.
     3. install RAPIDS via Conda, using the [RAPIDS Release Selector](https://docs.rapids.ai/install#selector).
         - BE CAREFUL HERE! - **IF WANNA USE TENSORFLOW, CUDA NEED TO BE IN V11.2**
-        - `conda create -n rapids-23.02 -c rapidsai -c conda-forge -c nvidia rapids=23.02 **python=3.10** cudatoolkit=11.8 dask-sql jupyterlab`
+        - `conda create -n rapids-23.02 -c rapidsai -c conda-forge -c nvidia rapids=23.02 python=3.10 cudatoolkit=11.8 dask-sql jupyterlab`
+    4. run RAPIDS via Conda, and deep learning with GPU starts here! :)
+        - run in cmd: conda activate rapids-23.02
+        - run in cmd: `jupyter lab` OR `jupyter notebook`
+        - run in jupyter: import cuda - if no errors, means it is likely that installation is successful :)
 
 
 

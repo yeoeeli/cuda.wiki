@@ -13,7 +13,7 @@ Hardware (existing computer was kinda noisy while the script was running)
   - a decent CPU - current on i5 Xeon
 
 Software 
-  - Windows 11 
+  - Windows 11 (i was on Windows 10 enterprise lol)
   - [CUDA toolkit](https://developer.nvidia.com/cuda-11-8-0-download-archive)
     - **PLEASE INSTALL THE 11.8 VERSION UNLESS YOU WANT TO RUN TENSORFLOW ON CUDA THEN USE 11.2 VERSION**, because [RAPIDS](https://docs.rapids.ai/install) only supports up to 11.8. ONLY INSTALL IT ON THE HOST WINDOWS NOT ON THE UBUNTU!!!!
     - Check [here](https://developer.nvidia.com/cuda-gpus) to see if the GPU is compatible 

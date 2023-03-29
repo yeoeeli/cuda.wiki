@@ -17,6 +17,7 @@ Software
   - [CUDA toolkit](https://developer.nvidia.com/cuda-11-8-0-download-archive)
     - **PLEASE INSTALL THE 11.8 VERSION**, because [RAPIDS](https://docs.rapids.ai/install) only supports up to 11.8. ONLY INSTALL IT ON THE HOST WINDOWS NOT ON THE UBUNTU!!!!
     - Check [here](https://developer.nvidia.com/cuda-gpus) to see if the GPU is compatible 
-  - Ubuntu via WSL2 - this requires around 40gb of SSD space
-    - pls refer below to see how to install! 
+  - Ubuntu via WSL2 - this requires around 40gb of SSD space, and abit complicated. follow step by step
+    1. run `wsl --install -d Ubuntu-22.04` on windows command line. this will install Ubuntu v22.04
+    2. 
 

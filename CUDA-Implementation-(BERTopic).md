@@ -7,6 +7,7 @@ Data spec - refer [here](https://github.com/yeoeeli/nlp_topic_modelling/wiki/2.4
 
 Reference
   - https://medium.com/rapids-ai/faster-topic-modeling-with-bertopic-and-rapids-cuml-5c7559aba898
+  - tips on how to make it run faster https://maartengr.github.io/BERTopic/getting_started/tips_and_tricks/tips_and_tricks.html#speed-up-umap
 
 Implementation
 ```

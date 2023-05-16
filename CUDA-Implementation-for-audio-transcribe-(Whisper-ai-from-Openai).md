@@ -13,3 +13,4 @@ Installation required (in this sequence)
 Reference
   - installation of whisper ai https://www.youtube.com/watch?v=ABFqbY_rmEk&t=516s
   - how to use whisper ai using CUDA https://www.youtube.com/watch?v=q8Q8CCDdSKo
+  - debugging tips if cannot detect cuda https://github.com/openai/whisper/discussions/47

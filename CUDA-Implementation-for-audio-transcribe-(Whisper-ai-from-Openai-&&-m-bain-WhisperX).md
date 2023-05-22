@@ -19,3 +19,14 @@
 **How to use**
 
 ![image](https://github.com/yeoeeli/cuda/assets/129024049/f1081981-d568-4924-b23a-a92210d4b4f2)
+
+
+# Using WhisperX for speaker diarization
+Installation
+  - ensure lightning-fabric 2.0.2 is installed 
+  - ensure cmd is ran as administrator (becoz they need to write in the speechbrain models into .cache folder in Users (under Admin) directory
+
+Sample code command in cmd
+  - `whisperx few_good_men.wav --language en --model large-v2 --device cuda --diarize --hf_token 'tokenstring'`
+![image](https://github.com/yeoeeli/cuda/assets/129024049/3ead269a-097a-4b56-9326-1eb5a3574e7a)
+

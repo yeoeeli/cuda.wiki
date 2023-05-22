@@ -28,5 +28,7 @@ Installation
 
 Sample code command in cmd
   - `whisperx few_good_men.wav --language en --model large-v2 --device cuda --diarize --hf_token 'tokenstring'`
+
 ![image](https://github.com/yeoeeli/cuda/assets/129024049/3ead269a-097a-4b56-9326-1eb5a3574e7a)
+![image](https://github.com/yeoeeli/cuda/assets/129024049/c1f6a4bd-1252-4be3-82a1-ec4a726fd9a4)
 
